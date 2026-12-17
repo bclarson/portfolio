@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Larson — Strategy</title>
+<meta name="description" content="Brian Larson is a strategy director in Portland working across brand, creative and digital experience.">
+<meta name="theme-color" content="#F3F0E8">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<header class="hdr">
+  <a class="hdr__mark" href="#/" aria-label="Brian Larson, home"><span class="hdr__full">Brian Larson</span><span class="hdr__short" aria-hidden="true">BL</span></a>
+  <div class="hdr__mid" id="hdrMid"></div>
+  <button class="hdr__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="view"></main>
+
+<nav id="menu" class="menu" aria-label="Projects" hidden>
+  <div class="menu__list" id="menuList"></div>
+  <a class="menu__row menu__row--all" id="menuAll" href="#/about"><span class="menu__n" aria-hidden="true">→</span><b>Speaking and writing</b><span class="menu__cat">Cannes Lions, SXSW, The Drum</span></a>
+  <div class="menu__foot">
+    <a href="#/about">About</a>
+    <span class="menu__links"><a id="menuMail" href="#"></a><a id="menuIn" href="#" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+  <div class="menu__cursor" id="menuCursor" aria-hidden="true"><img alt="" id="menuCursorImg"></div>
+</nav>
+
+<div id="lb" class="lb" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb__close" id="lbClose" type="button">Close</button>
+  <button class="lb__nav lb__nav--prev" id="lbPrev" type="button" aria-label="Previous image"><span aria-hidden="true">←</span></button>
+  <img id="lbImg" alt="">
+  <button class="lb__nav lb__nav--next" id="lbNext" type="button" aria-label="Next image"><span aria-hidden="true">→</span></button>
+  <p class="lb__count" id="lbCount"></p>
+</div>
+
+<!-- Arrow pointer, carried over from note-for-jack. The tip sits at (8,8) in a 56 by 56 box. -->
+<div id="cursor" aria-hidden="true">
+  <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg"><polygon points="8,8 28,8 22,14 44,36 36,44 14,22 8,28"/></svg>
+</div>
+
+<noscript><p style="padding:96px 24px;font-family:monospace">This site needs JavaScript to show the work.</p></noscript>
+<script src="js/data.js"></script>
+<!-- locked -->
+<script src="locked/crocs-website.js"></script>
+<script src="locked/crocs-growth.js"></script>
+<script src="locked/openai.js"></script>
+<script src="locked/erin.js"></script>
+<script src="locked/experience-strategy.js"></script>
+<!-- /locked -->
+<script src="js/app.js"></script>
+</body>
+</html>
